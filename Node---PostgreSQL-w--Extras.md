@@ -26,7 +26,7 @@ connection pooling allows for multiple users to have access to our database. We 
     * sequelize-cli has commands such as db:seed and db:migrate that will help us with with building our application.  
 
 ## Configuration
-We need to set up a file that will connect with our database. ([link](https://node-postgres.com/features/connecting#programmatic))
+We need to set up a file that will connect with our database. ([link](https://node-postgres.com/features/connecting#programmatic))  
 Then we can expose our single connection to our application and just require it in a case by case basis.  
 
 ## Examples
