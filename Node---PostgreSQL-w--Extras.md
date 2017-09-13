@@ -8,7 +8,7 @@ npm install sequelize --save
 npm install sequelize-cli --save  
   
 > --save vs -g  
---save will install inside our local node_modules folder  
+--save will install inside our local node_modules folder and also add to our local package.json dependencies file  
 -g will install inside the global node_modules folder  
 
 ## What am i installing ?
