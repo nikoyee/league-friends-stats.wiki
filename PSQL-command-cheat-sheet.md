@@ -1,6 +1,9 @@
 # Enter Postgres
     psql
 
+# Quit Postgres
+    \q
+
 # List All Database
     \l
 
