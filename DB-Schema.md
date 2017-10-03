@@ -19,5 +19,5 @@
 * created_at: Date
 * updated_at: Date
 
-User has one friends_list
+User has one friends_list   
 Friends List has many Friends
